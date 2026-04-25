@@ -6,11 +6,15 @@ const iconMap = {
   'chevron-left': 'lucide:chevron-left',
   'chevron-right': 'lucide:chevron-right',
   plus: 'lucide:plus',
+  minus: 'lucide:minus',
   // status & feedback
-  'check-circle': 'lucide:check-circle',
+  'check-circle': 'lucide:circle-check',
+  'circle-check': 'lucide:circle-check',
   star: 'lucide:star',
   zap: 'lucide:zap',
   info: 'lucide:info',
+  activity: 'lucide:activity',
+  'loader-2': 'lucide:loader-circle',
   // time & people
   clock: 'lucide:clock',
   users: 'lucide:users',
@@ -19,7 +23,13 @@ const iconMap = {
   'shield-check': 'lucide:shield-check',
   // services
   search: 'lucide:search',
-  'bar-chart-2': 'lucide:bar-chart-2',
+  'file-search': 'lucide:file-search',
+  scan: 'lucide:scan',
+  bot: 'lucide:bot',
+  'pen-tool': 'lucide:pen-tool',
+  globe: 'lucide:globe',
+  'message-circle': 'lucide:message-circle',
+  'bar-chart-2': 'lucide:chart-bar',
   sparkles: 'lucide:sparkles',
   'pen-line': 'lucide:pen-line',
   'book-open': 'lucide:book-open',
@@ -30,11 +40,13 @@ const iconMap = {
   'mail-check': 'lucide:mail-check'
 } as const
 
+const fallbackIcon = 'lucide:circle-question-mark'
+
 defineProps<{
-  name: keyof typeof iconMap
+  name: keyof typeof iconMap | string
 }>()
 </script>
 
 <template>
-  <Icon :name="iconMap[name]" />
+  <Icon :name="iconMap[name as keyof typeof iconMap] || fallbackIcon" />
 </template>

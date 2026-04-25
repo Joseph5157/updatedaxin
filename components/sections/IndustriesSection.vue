@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import UPageGrid from '~/components/ui/UPageGrid.vue'
+import UPageSection from '~/components/ui/UPageSection.vue'
+
 type IndustryTab = {
   id: string
   shortLabel: string

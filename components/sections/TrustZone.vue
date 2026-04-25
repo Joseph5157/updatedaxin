@@ -1,3 +1,7 @@
+<script setup lang="ts">
+import UPageSection from '~/components/ui/UPageSection.vue'
+</script>
+
 <template>
   <UPageSection
     id="trust"
@@ -52,7 +56,7 @@
           </div>
           <div class="trust-feat">
             <div class="trust-feat-icon">
-              <AppIcon name="check-circle" />
+              <AppIcon name="circle-check" />
             </div>
             <div>
               <div class="trust-feat-title">Verified report handling</div>

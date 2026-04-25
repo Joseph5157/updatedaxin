@@ -13,7 +13,7 @@
       <div class="nav-right">
         <a href="https://wa.me/919999999999?text=Hello%20PlagExpert%2C%20I%20need%20help" class="nav-login">
           Contact
-          <AppIcon name="target" />
+          <AppIcon name="message-circle" />
         </a>
         <a href="https://wa.me/919999999999" class="btn btn-primary btn-sm">WhatsApp Us</a>
       </div>

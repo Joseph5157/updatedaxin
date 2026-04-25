@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import UPageGrid from '~/components/ui/UPageGrid.vue'
+import UPageSection from '~/components/ui/UPageSection.vue'
+
 const steps = [
   {
     step: 'STEP 01',
@@ -45,7 +48,7 @@ const steps = [
         class="group h-full border border-[var(--border)] bg-white shadow-[0_10px_30px_rgba(15,33,55,0.05)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,33,55,0.10)] dark:border-slate-800 dark:bg-slate-900"
       >
         <div class="flex items-start gap-4">
-          <div class="flex h-12 w-12 flex-none items-center justify-center rounded-[14px] bg-[var(--accent-t)] text-[var(--accent-d)] transition duration-300 group-hover:scale-105 group-hover:bg-[var(--accent)] group-hover:text-white dark:bg-slate-800 dark:text-emerald-400">
+          <div class="flex h-12 w-12 flex-none items-center justify-center rounded-[14px] bg-[var(--accent-t)] text-[var(--accent-d)] transition duration-300 group-hover:scale-105 group-hover:bg-[var(--accent)] group-hover:text-white dark:bg-slate-800 dark:text-[var(--accent)]">
             <AppIcon :name="step.icon" />
           </div>
           <div class="min-w-0">

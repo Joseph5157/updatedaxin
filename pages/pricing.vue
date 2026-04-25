@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import CTAFooter from '~/components/sections/CTAFooter.vue'
+import PricingSection from '~/components/sections/PricingSection.vue'
+
 const homeStore = useHomeStore()
 const { activePricing } = storeToRefs(homeStore)
 const { pricingCards } = usePricing()

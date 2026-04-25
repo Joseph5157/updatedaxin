@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import UPageSection from '~/components/ui/UPageSection.vue'
+
 const stats = [
   {
     value: 10000,
@@ -59,7 +61,7 @@ const badges = [
         :visible-once="{ opacity: 1, y: 0, transition: { duration: 600, delay: i * 90, ease: [0.16, 1, 0.3, 1] } }"
         class="group border border-[var(--border)] bg-white/90 shadow-[0_10px_30px_rgba(15,33,55,0.05)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_45px_rgba(15,33,55,0.12)] dark:border-slate-800 dark:bg-slate-900/90"
       >
-        <div class="mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--accent-t)] text-[var(--accent-d)] transition duration-300 group-hover:scale-105 dark:bg-slate-800 dark:text-emerald-400">
+        <div class="mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--accent-t)] text-[var(--accent-d)] transition duration-300 group-hover:scale-105 dark:bg-slate-800 dark:text-[var(--accent)]">
           <AppIcon :name="stat.icon" />
         </div>
         <div class="text-3xl font-bold tracking-tight text-[var(--text)] dark:text-white">
@@ -75,7 +77,7 @@ const badges = [
       <UCard class="overflow-hidden border border-[var(--border)] bg-white/90 shadow-[0_10px_30px_rgba(15,33,55,0.05)] dark:border-slate-800 dark:bg-slate-900/90">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <div class="flex items-center gap-3">
-            <span class="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--accent-t)] text-[var(--accent-d)] dark:bg-slate-800 dark:text-emerald-400">
+            <span class="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--accent-t)] text-[var(--accent-d)] dark:bg-slate-800 dark:text-[var(--accent)]">
               <span class="absolute inset-0 animate-ping rounded-full bg-[var(--accent)]/20" />
               <AppIcon name="clock" />
             </span>

@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import UPageSection from '~/components/ui/UPageSection.vue'
+
 type ServiceCard = {
   id: string
   title: string
@@ -47,7 +49,7 @@ defineProps<{
         class="group relative h-full overflow-hidden border border-[var(--border)] bg-white/90 p-1 shadow-[0_10px_30px_rgba(15,33,55,0.05)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(15,33,55,0.12)] dark:border-slate-800 dark:bg-slate-900/90"
       >
         <div class="rounded-[1.35rem] bg-[linear-gradient(180deg,#ffffff_0%,#fbfffd_100%)] p-6 transition duration-300 group-hover:bg-[linear-gradient(180deg,#f8fffd_0%,#effcf8_100%)] dark:bg-slate-950">
-          <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--accent-t)] text-[var(--accent-d)] shadow-[0_8px_18px_rgba(14,168,130,0.12)] transition duration-300 group-hover:scale-105 group-hover:bg-[var(--accent)] group-hover:text-white dark:bg-slate-800 dark:text-emerald-400">
+          <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--accent-t)] text-[var(--accent-d)] shadow-[0_8px_18px_rgba(37,99,235,0.12)] transition duration-300 group-hover:scale-105 group-hover:bg-[var(--accent)] group-hover:text-white dark:bg-slate-800 dark:text-[var(--accent)]">
             <AppIcon :name="service.icon" />
           </div>
           <h3 class="text-xl font-semibold tracking-tight text-[var(--text)] dark:text-white">
@@ -59,7 +61,7 @@ defineProps<{
 
           <!-- Hover-expand hint -->
           <div class="service-expand mt-2">
-            <span class="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-t)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-d)] dark:bg-slate-800 dark:text-emerald-400">
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-t)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-d)] dark:bg-slate-800 dark:text-[var(--accent)]">
               <AppIcon name="info" class="h-3 w-3" />
               {{ serviceHints[service.id] }}
             </span>
@@ -69,7 +71,7 @@ defineProps<{
             <span>Private workflow</span>
             <NuxtLink
               :to="serviceLinks[service.id] ?? '/#pricing'"
-              class="flex items-center gap-1 text-[var(--text-3)] transition duration-300 group-hover:translate-x-1 group-hover:text-[var(--accent-d)] dark:group-hover:text-emerald-400"
+              class="flex items-center gap-1 text-[var(--text-3)] transition duration-300 group-hover:translate-x-1 group-hover:text-[var(--accent-d)] dark:group-hover:text-[var(--accent)]"
             >
               Explore
               <AppIcon name="arrow-right" class="h-3.5 w-3.5" />

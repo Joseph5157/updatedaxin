@@ -8,10 +8,10 @@
 }
 
 :root {
-  --accent: #0ea882;
-  --accent-d: #0b8a6b;
-  --accent-t: #e8f8f4;
-  --accent-t2: #c8ede4;
+  --accent: #2563eb;
+  --accent-d: #1d4ed8;
+  --accent-t: #eff6ff;
+  --accent-t2: #dbeafe;
   --navy: #0f2137;
   --navy-mid: #1a3250;
   --text: #0f1923;
@@ -19,7 +19,7 @@
   --text-3: #8899a6;
   --bg: #ffffff;
   --bg-warm: #f8faf9;
-  --bg-blush: #f0faf7;
+  --bg-blush: #eff6ff;
   --border: #e2eae7;
   --border-2: #c8d8d2;
   --r-card: 20px;
@@ -49,8 +49,8 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   background:
-    radial-gradient(circle at top left, rgba(14, 168, 130, 0.1), transparent 28%),
-    radial-gradient(circle at 85% 0%, rgba(15, 33, 55, 0.08), transparent 24%),
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.1), transparent 28%),
+    radial-gradient(circle at 85% 0%, rgba(15, 23, 42, 0.08), transparent 24%),
     linear-gradient(180deg, #ffffff 0%, #fbfcfb 100%);
 }
 
@@ -63,13 +63,8 @@ ul {
   list-style: none;
 }
 
-button,
-a {
-  outline: none;
-}
-
 :focus-visible {
-  outline: 3px solid rgba(14, 168, 130, 0.35);
+  outline: 3px solid rgba(37, 99, 235, 0.35);
   outline-offset: 3px;
 }
 
@@ -151,7 +146,7 @@ p {
 .btn-primary:hover {
   background: var(--accent-d);
   transform: translateY(-1px);
-  box-shadow: 0 4px 16px rgba(14, 168, 130, 0.3);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
 }
 
 .btn-outline {
@@ -388,8 +383,8 @@ section[data-slot="root"] {
 
 .trust-statement {
   margin-top: 16px;
-  background: rgba(14, 168, 130, 0.15);
-  border: 1px solid rgba(14, 168, 130, 0.3);
+  background: rgba(37, 99, 235, 0.15);
+  border: 1px solid rgba(37, 99, 235, 0.3);
   border-radius: var(--r-card);
   padding: 24px 28px;
   display: flex;

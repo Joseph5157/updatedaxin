@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import CTAFooter from '~/components/sections/CTAFooter.vue'
+import FAQSection from '~/components/sections/FAQSection.vue'
+
 const { faqItems } = usePricing()
 
 useSeoMeta({

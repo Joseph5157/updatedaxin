@@ -2,6 +2,23 @@ export default defineNuxtConfig({
   modules: ['@nuxt/ui', '@nuxt/fonts', '@nuxt/icon', '@pinia/nuxt', '@nuxtjs/seo', '@vueuse/motion/nuxt'],
   components: [{ path: '~/components', pathPrefix: false }],
   css: ['~/assets/css/main.css'],
+  colorMode: {
+    preference: 'light',
+    fallback: 'light'
+  },
+  icon: {
+    provider: 'server',
+    serverBundle: {
+      collections: ['lucide']
+    },
+    clientBundle: {
+      scan: {
+        globInclude: ['components/**/*.{vue,ts}', 'layouts/**/*.{vue,ts}', 'pages/**/*.{vue,ts}', 'composables/**/*.{ts,js}', 'app.vue'],
+        globExclude: ['node_modules', '.nuxt', '.output']
+      }
+    },
+    fallbackToApi: true
+  },
   vite: {
     optimizeDeps: {
       noDiscovery: true

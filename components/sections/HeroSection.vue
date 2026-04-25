@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import UPageHero from '~/components/ui/UPageHero.vue'
+
 const { trackCta } = useCtaTracking()
 
 const heroMetrics = [
@@ -50,7 +52,7 @@ const whatsappChatLink = 'https://wa.me/919999999999?text=Hello%20PlagExpert%2C%
         <template #links>
           <UButton
             size="xl"
-            class="bg-gradient-to-r from-[var(--accent)] to-emerald-400 text-white shadow-[0_14px_30px_rgba(14,168,130,0.25)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_36px_rgba(14,168,130,0.32)] dark:from-emerald-500 dark:to-teal-400"
+            class="bg-gradient-to-r from-[var(--accent)] to-blue-400 text-white shadow-[0_14px_30px_rgba(37,99,235,0.25)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_36px_rgba(37,99,235,0.32)] dark:from-blue-500 dark:to-sky-400"
             :to="whatsappBuyLink"
             target="_blank"
             rel="noopener noreferrer"
@@ -108,7 +110,7 @@ const whatsappChatLink = 'https://wa.me/919999999999?text=Hello%20PlagExpert%2C%
                 :visible-once="{ opacity: 1, y: 0, transition: { duration: 600, delay: i * 80, ease: [0.16, 1, 0.3, 1] } }"
                 class="border border-[var(--border)] bg-white/90 text-center shadow-[0_10px_30px_rgba(15,33,55,0.05)] dark:border-slate-800 dark:bg-slate-900/90"
               >
-                <div class="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--accent-t)] text-[var(--accent-d)] dark:bg-slate-800 dark:text-emerald-400">
+                <div class="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--accent-t)] text-[var(--accent-d)] dark:bg-slate-800 dark:text-[var(--accent)]">
                   <AppIcon :name="metric.icon" />
                 </div>
                 <div class="text-3xl font-bold tracking-tight text-[var(--text)] dark:text-white">

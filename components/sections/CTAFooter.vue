@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import UPageCTA from '~/components/ui/UPageCTA.vue'
+
 const { trackCta } = useCtaTracking()
 
 const viewPlansLink = '/#pricing'
