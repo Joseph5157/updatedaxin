@@ -1,0 +1,12 @@
+.nuxt
+node_modules
+.env
+*.log
+dist
+.output
+
+# Generated/test files
+esbuild-local.exe
+esbuild-wrapper.cmd
+cscript-test.vbs
+spawn-trace.cjs
